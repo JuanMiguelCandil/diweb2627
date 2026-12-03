@@ -1,10 +1,128 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mi Página Web - Base Visual</title>
+  <style>
+    /* 3. Paleta de colores */
+    :root {
+      --color-primario: #1e3a8a;
+      --color-secundario: #3b82f6;
+      --color-fondo-pagina: #f1f5f9;
+      --color-fondo-tarjeta: #ffffff;
+      --color-texto-principal: #1e293b;
+      --color-texto-suave: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 1. Familia tipográfica y 4. Color de fondo general */
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--color-fondo-pagina);
+      color: var(--color-texto-principal);
+      line-height: 1.6;
+      /* 6. Espaciado entre líneas para mejorar legibilidad */
+    }
+
+    /* 5. Gradiente de fondo y 6. Alineación centrada en la cabecera */
+    header {
+      background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 4rem 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+
+    /* 2. Tamaños para títulos y párrafos */
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.75rem;
+    }
+
+    header p {
+      font-size: 1.15rem;
+      max-width: 650px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+
+    /* Contenedor principal centrado */
+    main {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* 4. Color de fondo en tarjetas y espaciado interno */
+    .tarjeta {
+      background-color: var(--color-fondo-tarjeta);
+      padding: 2rem;
+      border-radius: 10px;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    }
+
+    /* 2. Jerarquía de tamaños para subtítulos */
+    h2 {
+      font-size: 1.75rem;
+      color: var(--color-primario);
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      color: var(--color-texto-suave);
+      margin-bottom: 0.75rem;
+    }
+
+    /* 2 y 6. Tamaño y separación de párrafos */
+    p {
+      font-size: 1rem;
+      margin-bottom: 1.25rem;
+    }
+
+    /* 6. Alineación justificada */
+    .texto-justificado {
+      text-align: justify;
+    }
+
+    /* Estilo del botón coherente con la paleta */
+    .boton {
+      display: inline-block;
+      background-color: var(--color-secundario);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      margin-top: 0.5rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .boton:hover {
+      background-color: var(--color-primario);
+    }
+
+    /* Pie de página */
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 3rem;
+      color: var(--color-texto-suave);
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
+
 <body>
 
   <header>
@@ -16,12 +134,12 @@
     <section class="tarjeta">
       <h2>Sección de Contenido Principal</h2>
       <p>
-        Este es un párrafo de ejemplo para probar la legibilidad de la tipografía seleccionada, 
-        el contraste con el fondo y el espaciado entre líneas. Puedes sustituir este texto por 
+        Este es un párrafo de ejemplo para probar la legibilidad de la tipografía seleccionada,
+        el contraste con el fondo y el espaciado entre líneas. Puedes sustituir este texto por
         el contenido real de tu práctica.
       </p>
       <p class="texto-justificado">
-        Este segundo párrafo utiliza alineación justificada y mantiene una separación inferior 
+        Este segundo párrafo utiliza alineación justificada y mantiene una separación inferior
         consistente respecto a otros elementos para evitar que el diseño se vea sobrecargado.
       </p>
       <a href="#" class="boton">Llamada a la acción</a>
@@ -31,7 +149,7 @@
       <h2>Subsección Secundaria</h2>
       <h3>Subtítulo de tercer nivel</h3>
       <p>
-        Aquí puedes añadir más bloques de información, listas o artículos manteniendo la misma 
+        Aquí puedes añadir más bloques de información, listas o artículos manteniendo la misma
         coherencia visual definida en la paleta de colores.
       </p>
     </section>
@@ -42,4 +160,5 @@
   </footer>
 
 </body>
+
 </html>
