@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú y formulario</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <h1 id="inicio">Bienvenido a mi página</h1>
+    <p>Ejemplo de menú horizontal y formulario de contacto.</p>
+
+    <form id="contacto">
+        <h2>Formulario de contacto</h2>
+
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" placeholder="Escribe tu correo" required>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+
+        <label>
+            <input type="checkbox" required>
+            Acepto la política de privacidad
+        </label>
+
+        <button type="submit">Enviar mensaje</button>
+        <button type="reset" disabled>Botón desactivado</button>
+    </form>
+
+</body>
+</html>
